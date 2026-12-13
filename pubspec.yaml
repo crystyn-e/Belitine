@@ -1,0 +1,44 @@
+name: belitine_app
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  http: ^1.6.0
+  shared_preferences: ^2.5.6
+  image_picker: ^1.2.4
+  webview_flutter: ^4.14.1
+  intl: ^0.20.3
+  google_fonts: ^8.2.1
+  url_launcher: ^6.3.1
+
+  # --- TAMBAHAN UNTUK FITUR PETA & LOKASI (SHOPEE CLONE) ---
+  google_maps_flutter: ^2.6.0
+  geocoding: ^3.0.0
+  geolocator: ^11.0.0
+
+  material_ui: any
+  flutter_map: ^8.4.0
+  latlong2: ^0.10.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
